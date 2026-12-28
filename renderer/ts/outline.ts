@@ -12,17 +12,7 @@ import { el } from "./utils.js";
 
 /** What can be picked on the radar: the platform, a whole chain, one block of a chain, a channel. */
 export type RadarKind =
-  | "radar"
-  | "transmitter"
-  | "receiver"
-  | "waveform"
-  | "pa"
-  | "lna"
-  | "mixer"
-  | "baseband"
-  | "adc"
-  | "tx"
-  | "rx";
+  "radar" | "transmitter" | "receiver" | "waveform" | "pa" | "lna" | "mixer" | "baseband" | "adc" | "tx" | "rx";
 /** What can be picked among the targets. */
 export type TargetKind = "point" | "mesh";
 export type NodeKind = RadarKind | TargetKind;
